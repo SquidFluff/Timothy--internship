@@ -112,6 +112,71 @@
   gap: 6px;
 }
 
+.explore-filter {
+  width: 100%;
+}
+
+.explore-item {
+  display: block;
+  min-width: 0;
+}
+
+.explore-skeleton-grid {
+  width: 100%;
+  margin-right: 0;
+  margin-left: 0;
+}
+
+.explore-skeleton-card {
+  min-height: 455px;
+  overflow: hidden;
+}
+
+.explore-skeleton-card .author_list_pp {
+  z-index: 101;
+}
+
+.explore-countdown-skeleton {
+  position: absolute;
+  right: 20px;
+  z-index: 100;
+}
+
+.explore-skeleton-card .nft__item_info {
+  display: flex;
+  min-height: 58px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.explore-like-skeleton {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.explore-item .author_list_pp img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.explore-item .nft__item_preview {
+  object-fit: contain;
+  max-height: 350px;
+}
+
+.explore-load-more {
+  position: relative;
+  z-index: 2;
+}
+
+.explore-load-more-button {
+  position: relative;
+  scroll-margin-top: 120px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .skeleton-box::after {
     animation: none;
